@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-
+📫 [GitHub](https://github.com/ahlamfarah)
 
 ---
 
@@ -17,17 +17,14 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | Singly linked list with insert, delete and reverse ||
-| 2 | Functions & Arrays |Reusable C++ functions for traversing, searching and summarising arrays | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab02-functions-arrays) |
-| 3 | Timed O(n), O(n²) and O(log n) implementations and compared how they scale | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | A dynamic array list with insert, remove, search and automatic resizing | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab04-array-list) |
-| 5 | A singly linked list with insertion, deletion, traversal and deep copy | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | A linked list built on top of an array, plus recursive traversal and search| A linked list inside an array; recursive functions | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Array and linked stacks, circular and linked queues, and a bracket checker | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Sequential, binary and interpolation search, with hash tables and collision handling | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Selection, insertion, merge and quick sort, compared by runtime| [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab09-sorting) |
-
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+| 2 | Functions & Arrays | Reusable C++ functions for traversing, searching and summarising arrays | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab02-functions-arrays) |
+| 3 | Complexity Analysis | Timed O(n), O(n²) and O(log n) implementations and compared how they scale | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | A dynamic array list with insert, remove, search and automatic resizing | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | A singly linked list with insertion, deletion, traversal and deep copy | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | A linked list built on top of an array, plus recursive traversal and search | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, and a bracket checker | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Sequential, binary and interpolation search, with hash tables and collision handling | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Selection, insertion, merge and quick sort, compared by runtime | [view](https://github.com/ahlamfarah/ahlamfarah.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
@@ -52,4 +49,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+WRITE 2-3 SENTENCES HERE
