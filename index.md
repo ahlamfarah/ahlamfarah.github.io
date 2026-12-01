@@ -4,7 +4,7 @@ title: Ahlam Farah
 
 # Hi, I'm Ahlam Farah 👋
 
-AI student at **Bahçeşehir University**.
+AI Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
